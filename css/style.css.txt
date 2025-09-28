@@ -1,0 +1,14 @@
+portfolio/
+  index.html
+  projects.html
+  certificates.html
+  css/
+    style.css
+  img/
+  README.md
+*{box-sizing:border-box;font-family:Arial,system-ui}
+body{margin:0;padding:24px;background:#fff;color:#111}
+.nav{display:flex;gap:12px;margin-bottom:18px}
+a{text-decoration:none;color:inherit}
+#hero h1{margin:0;font-size:clamp(28px,4vw,40px)}
+.card{border:1px solid #eee;padding:12px;border-radius:8px;margin:10px 0}
